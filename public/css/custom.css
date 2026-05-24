@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+    --bg-color: #FFFFFF;
+    --text-color: #1D1D1F;
+    --muted-text: #6E6E73;
+    --border-color: #E5E7EB;
+    --border-warm: #E5E7EB;
+    --card-bg: #F5F5F7;
+    --btn-bg: #000000;
+    --btn-text: #FFFFFF;
+    --btn-hover-bg: #1D1D1F;
+    --input-bg: #FFFFFF;
+    --accent-color: #000000;
+    
+    --success-color: #10B981;
+    --warning-color: #F59E0B;
+    --danger-color: #EF4444;
+    
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --soft-shadow: none;
+    --premium-shadow: none;
+}
+
+.dark-theme {
+    --bg-color: #000000;
+    --text-color: #F5F5F7;
+    --muted-text: #C7C7CC;
+    --border-color: #2D2D2F;
+    --border-warm: #2D2D2F;
+    --card-bg: #1C1C1E;
+    --btn-bg: #FFFFFF;
+    --btn-text: #000000;
+    --btn-hover-bg: #E5E7EB;
+    --input-bg: #121212;
+    --accent-color: #FFFFFF;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-family);
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.02em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-family);
+    font-weight: 800;
+    color: var(--text-color);
+    letter-spacing: -0.03em;
+}
+
+/* Apple Styled Header Banner */
+.premium-gradient-bg {
+    background: var(--card-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-color) !important;
+    border-radius: 16px !important;
+}
+
+.premium-gradient-bg h1, .premium-gradient-bg p {
+    color: var(--text-color) !important;
+}
+
+/* Global Navbar */
+.navbar-premium {
+    background: var(--bg-color) !important;
+    border-bottom: 1px solid var(--border-color);
+    padding: 0.9rem 1.5rem;
+    transition: all 0.25s ease;
+}
+
+.navbar-brand-premium {
+    font-family: var(--font-family);
+    font-weight: 800;
+    font-size: 1.3rem;
+    color: var(--text-color) !important;
+    letter-spacing: -0.04em;
+}
+
+/* Monochromatic Apple Buttons */
+.btn-premium {
+    background-color: var(--btn-bg) !important;
+    border: 1px solid var(--btn-bg) !important;
+    color: var(--btn-text) !important;
+    font-weight: 600;
+    padding: 0.55rem 1.4rem;
+    border-radius: 20px;
+    font-size: 0.88rem;
+    transition: all 0.2s ease;
+}
+
+.btn-premium:hover {
+    background-color: var(--btn-hover-bg) !important;
+    border-color: var(--btn-hover-bg) !important;
+    color: var(--btn-text) !important;
+}
+
+.btn-premium-outline {
+    background: transparent !important;
+    border: 1px solid var(--text-color) !important;
+    color: var(--text-color) !important;
+    font-weight: 600;
+    padding: 0.55rem 1.4rem;
+    border-radius: 20px;
+    font-size: 0.88rem;
+    transition: all 0.2s ease;
+}
+
+.btn-premium-outline:hover {
+    background-color: var(--text-color) !important;
+    color: var(--bg-color) !important;
+    border-color: var(--text-color) !important;
+}
+
+/* Minimalistic Flat Cards */
+.card-premium {
+    background: var(--card-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+    color: var(--text-color) !important;
+}
+
+.card-premium-hover:hover {
+    transform: translateY(-2px);
+    border-color: var(--text-color) !important;
+}
+
+/* Circular categories */
+.circular-category-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.circular-category-image {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.circular-category-link:hover .circular-category-image {
+    transform: scale(1.05);
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    border-color: var(--text-color);
+}
+
+.circular-category-text {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--muted-text);
+    text-align: center;
+}
+
+.circular-category-link:hover .circular-category-text {
+    color: var(--text-color);
+}
+
+/* Product Cards */
+.product-card {
+    border: 1px solid var(--border-color) !important;
+    background: var(--card-bg) !important;
+    border-radius: 12px !important;
+}
+
+.product-image-container {
+    position: relative;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    overflow: hidden;
+    background: var(--bg-color);
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.product-image-placeholder {
+    color: var(--text-color);
+    font-size: 3.5rem;
+    opacity: 0.8;
+}
+
+.product-category-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: var(--card-bg);
+    color: var(--text-color);
+    font-weight: 700;
+    font-size: 0.65rem;
+    padding: 0.25rem 0.55rem;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+}
+
+.product-seller-info {
+    font-size: 0.75rem;
+    color: var(--muted-text);
+    font-weight: 600;
+}
+
+/* Inputs & Form Controls */
+.form-control-premium {
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    border: 1px solid var(--border-color);
+    font-weight: 500;
+    background-color: var(--input-bg) !important;
+    color: var(--text-color) !important;
+    transition: all 0.2s ease;
+}
+
+.form-control-premium:focus {
+    border-color: var(--text-color);
+    box-shadow: 0 0 0 3px rgba(110, 110, 115, 0.12);
+}
+
+/* Status Badges */
+.badge-status {
+    padding: 0.35rem 0.75rem;
+    font-weight: 700;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    letter-spacing: 0.02em;
+    border: 1px solid var(--border-color);
+    background-color: var(--card-bg);
+    color: var(--text-color);
+}
+
+/* Stat Cards */
+.stat-card {
+    border-radius: 12px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 1.25rem;
+}
+
+.stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+/* Dashboard Sidebars */
+.dashboard-sidebar {
+    background: var(--bg-color);
+    color: var(--text-color);
+    min-height: 100vh;
+    border-right: 1px solid var(--border-color);
+}
+
+.dashboard-sidebar-link {
+    color: var(--text-color);
+    font-weight: 600;
+    padding: 0.75rem 1.1rem;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.dashboard-sidebar-link:hover, .dashboard-sidebar-link.active {
+    background: var(--card-bg);
+}
+
+/* Stars */
+.review-star {
+    color: var(--border-color);
+    font-size: 0.88rem;
+}
+
+.review-star.filled {
+    color: var(--text-color);
+}
+
+/* Tables */
+.table-premium th {
+    border-top: none;
+    border-bottom: 2px solid var(--border-color);
+    color: var(--text-color);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 0.05em;
+    padding: 0.85rem 1.1rem;
+}
+
+.table-premium td {
+    padding: 1rem 1.1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-color);
+}
+
+/* Etsy Style Search bar but Apple Minimalized */
+.etsy-search-group {
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    overflow: hidden;
+    background: var(--input-bg);
+}
+
+.etsy-search-input {
+    background-color: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    color: var(--text-color) !important;
+    padding-left: 1.1rem !important;
+}
+
+.etsy-search-btn {
+    background-color: transparent !important;
+    border: none !important;
+    color: var(--muted-text) !important;
+    padding-right: 1.1rem !important;
+    transition: color 0.2s ease;
+}
+
+.etsy-search-btn:hover {
+    color: var(--text-color) !important;
+}
+
+/* footer overrides */
+footer {
+    background-color: var(--bg-color) !important;
+    border-top: 1px solid var(--border-color) !important;
+    color: var(--muted-text) !important;
+}
+
+footer p {
+    color: var(--muted-text) !important;
+}
+
+footer .text-dark {
+    color: var(--text-color) !important;
+}
+
+/* Alert overrides */
+.alert {
+    background-color: var(--card-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-color) !important;
+    border-radius: 12px !important;
+}
+
+.alert-success i {
+    color: var(--success-color) !important;
+}
+
+.alert-danger i {
+    color: var(--danger-color) !important;
+}
+
+/* Dropdown Menu overrides */
+.dropdown-menu {
+    background-color: var(--bg-color) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+.dropdown-item {
+    color: var(--text-color) !important;
+}
+
+.dropdown-item:hover {
+    background-color: var(--card-bg) !important;
+}
+
+.btn-light {
+    background-color: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+.btn-light:hover {
+    background-color: var(--border-color) !important;
+}
+
+.text-primary {
+    color: var(--text-color) !important;
+}
+
+.text-secondary {
+    color: var(--muted-text) !important;
+}
